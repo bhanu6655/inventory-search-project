@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "productName": "Office Chair",
+    "category": "Furniture",
+    "price": 120,
+    "supplier": "ABC Traders"
+  },
+  {
+    "id": 2,
+    "productName": "Standing Desk",
+    "category": "Furniture",
+    "price": 280,
+    "supplier": "WorkSpace Co."
+  },
+  {
+    "id": 3,
+    "productName": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 25,
+    "supplier": "TechGear Ltd."
+  },
+  {
+    "id": 4,
+    "productName": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 85,
+    "supplier": "TechGear Ltd."
+  },
+  {
+    "id": 5,
+    "productName": "LED Monitor 24 inch",
+    "category": "Electronics",
+    "price": 210,
+    "supplier": "DisplayPro Inc."
+  },
+  {
+    "id": 6,
+    "productName": "Notebook Pack (100 pcs)",
+    "category": "Stationery",
+    "price": 15,
+    "supplier": "PaperWorld"
+  },
+  {
+    "id": 7,
+    "productName": "Ballpoint Pen Set",
+    "category": "Stationery",
+    "price": 8,
+    "supplier": "PaperWorld"
+  },
+  {
+    "id": 8,
+    "productName": "Filing Cabinet",
+    "category": "Furniture",
+    "price": 175,
+    "supplier": "ABC Traders"
+  },
+  {
+    "id": 9,
+    "productName": "Webcam HD 1080p",
+    "category": "Electronics",
+    "price": 55,
+    "supplier": "DisplayPro Inc."
+  },
+  {
+    "id": 10,
+    "productName": "Whiteboard 4x3 ft",
+    "category": "Office Supplies",
+    "price": 60,
+    "supplier": "BoardMasters"
+  },
+  {
+    "id": 11,
+    "productName": "Desk Lamp",
+    "category": "Office Supplies",
+    "price": 35,
+    "supplier": "BrightLite Co."
+  },
+  {
+    "id": 12,
+    "productName": "Printer Ink Cartridge",
+    "category": "Office Supplies",
+    "price": 22,
+    "supplier": "PrintSmart"
+  },
+  {
+    "id": 13,
+    "productName": "Ergonomic Footrest",
+    "category": "Furniture",
+    "price": 45,
+    "supplier": "WorkSpace Co."
+  },
+  {
+    "id": 14,
+    "productName": "USB-C Hub",
+    "category": "Electronics",
+    "price": 40,
+    "supplier": "TechGear Ltd."
+  },
+  {
+    "id": 15,
+    "productName": "Paper Shredder",
+    "category": "Office Supplies",
+    "price": 95,
+    "supplier": "BoardMasters"
+  }
+]
